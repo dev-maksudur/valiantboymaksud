@@ -16,8 +16,8 @@
 <a href="mailto:valiantmaksud@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>&nbsp;
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=valiantboymaksud&color=7c3aed&style=flat-square&label=PROFILE+VIEWS" />&nbsp;
-<img src="https://img.shields.io/github/followers/valiantboymaksud?style=flat-square&color=orange&label=Followers" />
+<img src="https://komarev.com/ghpvc/?username=dev-maksudur&color=7c3aed&style=flat-square&label=PROFILE+VIEWS" />&nbsp;
+<img src="https://img.shields.io/github/followers/dev-maksudur?style=flat-square&color=orange&label=Followers" />
 </div>
 
 ---
@@ -69,9 +69,9 @@ I'm a **Software Engineer** focused on backend systems, digital payment solution
 
 > I actively contribute to the ecosystem to improve developer experience.
 
-📦 **[Laravel LogPilot](https://github.com/valiantboymaksud/laravel-logpilot)** — Advanced logging & request tracing for Laravel. Easily manage logs, channels, and views.
+📦 **[Laravel LogPilot](https://github.com/dev-maksudur/laravel-logpilot)** — Advanced logging & request tracing for Laravel. Easily manage logs, channels, and views.
 
-📦 **[Laravel API Response](https://github.com/valiantboymaksud/laravel-api-response)** — Standardized, consistent JSON outputs for enterprise-grade APIs.
+📦 **[Laravel API Response](https://github.com/dev-maksudur/laravel-api-response)** — Standardized, consistent JSON outputs for enterprise-grade APIs.
 
 ---
 
@@ -110,7 +110,7 @@ A robust freelance services marketplace platform facilitating seamless collabora
 ## 🏆 GitHub Trophies
 
 <div align="center">
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=valiantboymaksud&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=4" />
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=dev-maksudur&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=4" />
 </div>
 
 ---
@@ -118,13 +118,13 @@ A robust freelance services marketplace platform facilitating seamless collabora
 ## 📊 GitHub Analytics
 
 <div align="center">
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=valiantboymaksud&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&count_private=true&include_all_commits=true" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=dev-maksudur&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&count_private=true&include_all_commits=true" />
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=valiantboymaksud&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&langs_count=8" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-maksudur&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&langs_count=8" />
 
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=valiantboymaksud&theme=radical&hide_border=true&background=0D1117" />
+<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=dev-maksudur&theme=radical&hide_border=true&background=0D1117" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=valiantboymaksud&theme=redical&hide_border=true&area=true&bg_color=0D1117" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dev-maksudur&theme=redical&hide_border=true&area=true&bg_color=0D1117" />
 </div>
 
 ---
@@ -149,9 +149,9 @@ A robust freelance services marketplace platform facilitating seamless collabora
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/valiantboymaksud/valiantboymaksud/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/valiantboymaksud/valiantboymaksud/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/valiantboymaksud/valiantboymaksud/output/github-contribution-grid-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-maksudur/dev-maksudur/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-maksudur/dev-maksudur/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dev-maksudur/dev-maksudur/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 </div>
 
